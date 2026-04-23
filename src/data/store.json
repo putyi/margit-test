@@ -1,0 +1,322 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Speckled Earth Vase",
+      "description": "Hand-thrown on the wheel from locally sourced stoneware clay, this tall vase bears the gentle speckles of iron-rich grog fired to cone 10. Each ring of the throwing process is intentionally preserved, celebrating the honest mark of the maker's hand. A meditative object for flowers or simply for being.",
+      "price": 78,
+      "material": "Stoneware, natural ash glaze",
+      "dimensions": "H 28 cm × Ø 12 cm",
+      "category": "vases",
+      "imagePath": "/assets/products/597558660_1338549698286669_6340242309397529746_n.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Terracotta Heirloom Bowl",
+      "description": "Coil-built by hand over three days, this wide bowl carries the warmth of unglazed terracotta on its outer walls and a food-safe ivory glaze within. The slightly irregular rim is intentional — a signature of slow, contemplative craft. Ideal for salads, fruits, or as a centrepiece vessel.",
+      "price": 65,
+      "material": "Red earthenware, interior food-safe glaze",
+      "dimensions": "H 10 cm × Ø 32 cm",
+      "category": "bowls",
+      "imagePath": "/assets/products/599498796_1338549964953309_1019249398646865640_n.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Wabi-Sabi Mug Duo",
+      "description": "Two wheel-thrown mugs celebrating the beauty of imperfection. The matte graphite-grey exterior transitions to a warm honey glaze inside, every sip offering a glimpse of molten amber. Comfortable D-ring handle, comfortable 300 ml capacity.",
+      "price": 52,
+      "material": "Stoneware, dual-layer glaze",
+      "dimensions": "H 9 cm × Ø 8 cm (each)",
+      "category": "mugs",
+      "imagePath": "/assets/products/632094573_1382994080508897_2717110713621280086_n.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Stone Grey Oval Platter",
+      "description": "A generous hand-built platter perfect for sharing. The asymmetric form and stone-grey celadon glaze evoke a smooth river pebble. Kiln-fired to high temperature for durability, dishwasher-safe, and oven-safe to 200 °C. Brings quiet ceremony to every meal.",
+      "price": 89,
+      "material": "Porcelain, celadon glaze",
+      "dimensions": "H 4 cm × 40 cm × 26 cm",
+      "category": "plates",
+      "imagePath": "/assets/products/634196246_1386032403538398_8441374549038973878_n.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Forest Moss Bud Vase",
+      "description": "A petite wheel-thrown bud vase with a narrow neck and generous shoulder. The layered green-to-brown glaze recalls lichen on bark. Perfect for a single wildflower stem on a windowsill or bedside table. Each piece varies subtly — no two are identical.",
+      "price": 38,
+      "material": "Stoneware, layered reactive glaze",
+      "dimensions": "H 14 cm × Ø 7 cm",
+      "category": "vases",
+      "imagePath": "/assets/products/634780888_1386032496871722_4604628390854881704_n.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Morning Ritual Breakfast Set",
+      "description": "A curated set: one bowl, one mug, and one small plate, all wheel-thrown and glazed in a coordinating warm sand palette. The slight texture on the exterior invites touch. Begin every morning with the pleasure of beautiful, purposeful objects.",
+      "price": 112,
+      "material": "Stoneware, matte sand glaze",
+      "dimensions": "Bowl Ø 16 cm, Mug H 9 cm, Plate Ø 20 cm",
+      "category": "sets",
+      "imagePath": "/assets/products/635858965_1388893923252246_9026937679714339877_n.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Dark Clay Oil Lamp",
+      "description": "Hand-built from iron-rich black clay, this oil lamp creates a warm amber glow when lit. The wide, flat reservoir holds standard lamp oil for several hours of light. A nod to ancient ceramic traditions, adapted for contemporary spaces.",
+      "price": 44,
+      "material": "Black stoneware, unglazed",
+      "dimensions": "H 6 cm × Ø 14 cm",
+      "category": "decorative",
+      "imagePath": "/assets/products/637330166_1387839900024315_8049471510589460938_n.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Sea Salt Ramen Bowl",
+      "description": "Generously sized and deeply satisfying to hold, this wheel-thrown bowl is glazed in layers of translucent blue-grey that pools to deeper tones in the foot ring. Wide, rounded walls keep soups warm. A vessel that makes every noodle dish feel like a ceremony.",
+      "price": 58,
+      "material": "Stoneware, layered blue-grey glaze",
+      "dimensions": "H 12 cm × Ø 18 cm",
+      "category": "bowls",
+      "imagePath": "/assets/products/642840047_10235941130421015_6167530791808233174_n.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Rustic Espresso Cup",
+      "description": "A wheel-thrown espresso cup that honours the ritual of the morning shot. Matte charcoal exterior with a burnt sienna interior glaze that deepens the colour of the coffee. 80 ml capacity, thick walls retain heat. Pairs perfectly with the Rustic Espresso Saucer.",
+      "price": 28,
+      "material": "Stoneware, dual-layer glaze",
+      "dimensions": "H 6 cm × Ø 6.5 cm",
+      "category": "mugs",
+      "imagePath": "/assets/products/645424371_10235941128700972_1521026434225047009_n.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Earthen Candlestick Pair",
+      "description": "Two hand-turned candlesticks in raw umber clay, glazed at the top to hold a standard candle securely. Their slightly tapering form and matte finish make them equally beautiful lit or unlit. Sold as a pair, each piece slightly unique in its proportions.",
+      "price": 62,
+      "material": "Stoneware, partial matte glaze",
+      "dimensions": "H 18 cm × Ø 6 cm base (each)",
+      "category": "decorative",
+      "imagePath": "/assets/products/645545533_1401410072000631_276575127154989511_n.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Ivory Porcelain Tea Cup",
+      "description": "Translucent porcelain at its finest — this delicate tea cup is wheel-thrown from the whitest clay and fired to cone 10. The thin walls allow you to see the colour of your tea; the modest loop handle sits comfortably in two fingers. For tea drinkers who appreciate beauty in the everyday.",
+      "price": 36,
+      "material": "Porcelain, clear glaze",
+      "dimensions": "H 7.5 cm × Ø 8 cm",
+      "category": "mugs",
+      "imagePath": "/assets/products/645559046_10235941129700997_3416797762433359722_n.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Amber Honey Pot",
+      "description": "A charming wheel-thrown honey pot with a hand-pulled lid and integrated ceramic dipper rest. The reactive amber glaze drips and pools at the foot like actual honey. A practical, beautiful object for the breakfast table.",
+      "price": 48,
+      "material": "Stoneware, reactive amber glaze",
+      "dimensions": "H 13 cm × Ø 9 cm (with lid)",
+      "category": "kitchen",
+      "imagePath": "/assets/products/645561330_1401286775346294_8421997613291871107_n.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Sage Green Herb Planter",
+      "description": "A wide-mouthed planter in sage green matte glaze, hand-built with drainage hole and matching saucer. Designed for a single herb — rosemary, thyme, or basil — on a kitchen windowsill. The organic oval form fits naturally beside a sink or stove.",
+      "price": 42,
+      "material": "Stoneware, matte sage glaze",
+      "dimensions": "H 10 cm × Ø 14 cm",
+      "category": "planters",
+      "imagePath": "/assets/products/645567247_10235989273024550_8201556398436785422_n.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Sienna Salt & Pepper Set",
+      "description": "A wheel-thrown salt and pepper duo in warm sienna red with incised grip texture. Cork stoppers seal each vessel; small pour holes are calibrated for coarse sea salt and cracked pepper. A considered, beautiful addition to any dining table.",
+      "price": 46,
+      "material": "Red stoneware, satin finish",
+      "dimensions": "H 8 cm × Ø 5 cm (each)",
+      "category": "kitchen",
+      "imagePath": "/assets/products/646198962_1401286602012978_5367554508787961425_n.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Charcoal Coupe Plate",
+      "description": "A wheel-thrown coupe plate with no rim — pure, clean surface for plating food artfully. The deep charcoal-black glaze contains flecks of iron that catch the light. Dishwasher and microwave safe. Makes every dish feel like fine dining.",
+      "price": 54,
+      "material": "Stoneware, iron-black glaze",
+      "dimensions": "H 3 cm × Ø 26 cm",
+      "category": "plates",
+      "imagePath": "/assets/products/646767527_10235989631753518_7400869923204812418_n.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Linen Textured Butter Dish",
+      "description": "A hand-built butter dish with an impressed linen texture on the base and a smooth-glazed lid. The soft off-white interior keeps butter fresh; the textured exterior is a quiet pleasure to touch. A small luxury for the daily table.",
+      "price": 39,
+      "material": "Earthenware, food-safe glaze",
+      "dimensions": "H 8 cm × 14 cm × 9 cm",
+      "category": "kitchen",
+      "imagePath": "/assets/products/648317822_1401286698679635_3592108368077709153_n.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Woodland Brown Teapot",
+      "description": "A six-cup wheel-thrown teapot in rich woodland brown with a hand-pulled spout and loop handle. The strainer holes are hand-pierced; the lid fits snugly. Holds 900 ml. For those who believe a proper pot of tea is one of life's great rituals.",
+      "price": 95,
+      "material": "Stoneware, satin brown glaze",
+      "dimensions": "H 18 cm × W 28 cm (with spout)",
+      "category": "sets",
+      "imagePath": "/assets/products/648736500_10236021715475591_6868807606230220674_n.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Lunar White Moon Bowl",
+      "description": "Inspired by the full moon, this shallow bowl is wheel-thrown from porcelain and glazed in multiple layers of pure white. Craters and undulations in the surface catch the light differently at every angle. Equally beautiful as a fruit bowl or as a sculptural object.",
+      "price": 72,
+      "material": "Porcelain, layered white glaze",
+      "dimensions": "H 7 cm × Ø 28 cm",
+      "category": "bowls",
+      "imagePath": "/assets/products/650763257_1410203524454619_7745116385098256963_n (1).jpg"
+    },
+    {
+      "id": 19,
+      "name": "Burnt Umber Pouring Jug",
+      "description": "A tall, elegant pouring jug in burnt umber with a pulled spout that pours cleanly without dripping. The generous handle is comfortable in any hand. Use it for water, juice, or simply as a vase for tall branches.",
+      "price": 68,
+      "material": "Stoneware, matte umber glaze",
+      "dimensions": "H 24 cm × Ø 10 cm",
+      "category": "kitchen",
+      "imagePath": "/assets/products/650763257_1410203524454619_7745116385098256963_n.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Dusk Gradient Sake Set",
+      "description": "A sake set of one flask and four cups, wheel-thrown in porcelain with a dusk gradient glaze — deep indigo at the base fading to pale blush at the rim. A ceremonial set that makes every shared drink feel like a small occasion.",
+      "price": 88,
+      "material": "Porcelain, gradient glaze",
+      "dimensions": "Flask H 16 cm, Cups H 5 cm (set of 5)",
+      "category": "sets",
+      "imagePath": "/assets/products/651171452_1410203604454611_5707936576583622630_n.jpg"
+    },
+    {
+      "id": 21,
+      "name": "Clay Earth Wall Tile",
+      "description": "A hand-pressed decorative wall tile with an organic relief pattern inspired by bark and moss. Unglazed, allowing the natural iron spots of the clay body to show. Can be hung as a single statement piece or grouped in a grid.",
+      "price": 34,
+      "material": "Stoneware, unglazed",
+      "dimensions": "20 cm × 20 cm × 1.5 cm",
+      "category": "decorative",
+      "imagePath": "/assets/products/654275457_1414064707401834_1279566650897342453_n.jpg"
+    },
+    {
+      "id": 22,
+      "name": "Riverstone Soap Dish",
+      "description": "A hand-formed soap dish in smooth grey-brown clay, shaped like a river stone. Ridges on the base keep soap dry between uses. Small and beautiful, it transforms the bathroom into a sanctuary.",
+      "price": 22,
+      "material": "Stoneware, satin grey glaze",
+      "dimensions": "H 2.5 cm × 12 cm × 8 cm",
+      "category": "decorative",
+      "imagePath": "/assets/products/656825760_1419402356868069_2728204051163422008_n.jpg"
+    },
+    {
+      "id": 23,
+      "name": "Midnight Blue Serving Bowl",
+      "description": "A large, deep wheel-thrown serving bowl in cobalt midnight blue with a reactive glaze that creates cloud-like patterns at the foot. A centrepiece for generous, convivial meals. The wide rim makes it easy to carry and serve from.",
+      "price": 76,
+      "material": "Stoneware, reactive cobalt glaze",
+      "dimensions": "H 13 cm × Ø 30 cm",
+      "category": "bowls",
+      "imagePath": "/assets/products/656837249_1419402580201380_5825813723947373089_n.jpg"
+    },
+    {
+      "id": 24,
+      "name": "Terracotta Tapas Dishes",
+      "description": "A set of five small terracotta tapas dishes, wheel-thrown and glazed in coordinating warm tones — blush, sand, and raw clay. Each holds about 150 ml. For antipasti, dips, condiments, or jewellery on a dressing table.",
+      "price": 58,
+      "material": "Earthenware, mixed glazes",
+      "dimensions": "H 4 cm × Ø 10 cm (each, set of 5)",
+      "category": "plates",
+      "imagePath": "/assets/products/657487702_1419402393534732_1085579312383639197_n.jpg"
+    },
+    {
+      "id": 25,
+      "name": "Sandstone Lidded Jar",
+      "description": "A wheel-thrown lidded jar in sandstone-beige with a textured exterior made by pressing dry clay through a linen mesh. The snug-fitting lid has a small clay knob handle. Use it for loose tea, spices, small treasures, or cotton balls.",
+      "price": 47,
+      "material": "Stoneware, textured matte glaze",
+      "dimensions": "H 15 cm × Ø 10 cm (with lid)",
+      "category": "kitchen",
+      "imagePath": "/assets/products/657795716_1419402466868058_6219670835361930001_n.jpg"
+    },
+    {
+      "id": 26,
+      "name": "Smoke & Ash Decorative Vase",
+      "description": "Raku-fired in an outdoor kiln with post-firing reduction in a metal bin, this vase bears unique carbon smoke patterns that can never be exactly replicated. Each piece is one-of-a-kind. A collector's item as much as a vessel.",
+      "price": 110,
+      "material": "Raku clay, smoke-fired, unglazed",
+      "dimensions": "H 22 cm × Ø 14 cm",
+      "category": "vases",
+      "imagePath": "/assets/products/661928811_1426962912778680_4489007353365767531_n.jpg"
+    },
+    {
+      "id": 27,
+      "name": "Harvest Ochre Fruit Bowl",
+      "description": "A wide, flat-footed fruit bowl in harvest ochre — a colour that glows like autumn sunlight. Wheel-thrown with a gently flared rim and a footed base for elegant elevation. Place it on a dining table, fill it with seasonal fruit, and watch the room come alive.",
+      "price": 82,
+      "material": "Stoneware, ochre reactive glaze",
+      "dimensions": "H 12 cm × Ø 34 cm",
+      "category": "bowls",
+      "imagePath": "/assets/products/669031826_1432570038884634_5672934472556190774_n.jpg"
+    },
+    {
+      "id": 28,
+      "name": "Pebble Trinket Tray",
+      "description": "A small hand-formed tray shaped like a smooth river pebble, with a shallow depression for rings, earrings, or a key. Glazed in a soft dove-grey that pairs with any interior. A thoughtful gift and a quiet, beautiful object.",
+      "price": 26,
+      "material": "Stoneware, matte dove glaze",
+      "dimensions": "H 1.5 cm × 14 cm × 10 cm",
+      "category": "decorative",
+      "imagePath": "/assets/products/672689441_1436595725148732_2469429782753921672_n.jpg"
+    },
+    {
+      "id": 29,
+      "name": "Vintage Cream Pitcher",
+      "description": "A petite wheel-thrown cream pitcher with a gently pinched spout and elegant loop handle. Glazed in vintage cream with a barely-there gloss, it pours cleanly and sits beautifully on a coffee tray or breakfast table. Holds 200 ml.",
+      "price": 32,
+      "material": "Stoneware, satin cream glaze",
+      "dimensions": "H 11 cm × Ø 7 cm",
+      "category": "kitchen",
+      "imagePath": "/assets/products/645559046_10235941129700997_3416797762433359722_n.jpg"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "Christmas Market",
+      "venue": "Vörösmarty Square",
+      "city": "Budapest",
+      "date": "2025-11-21",
+      "endDate": "2025-01-06",
+      "description": "Join us at Budapest's most beloved Christmas market in the heart of the city. Find handcrafted ceramics, unique gift ideas, and feel the warmth of the holiday season surrounded by the stunning architecture of Vörösmarty Square. Meet the maker, watch live demonstrations, and take home a piece of handmade magic.",
+      "highlights": ["Live throwing demonstrations", "Exclusive seasonal pieces", "Gift wrapping available", "Limited edition Christmas mugs"],
+      "imagePath": "/assets/events/for-events.jpg",
+      "openingHours": "Mon–Thu 10:00–20:00, Fri–Sun 10:00–22:00",
+      "boothNumber": "C-14"
+    },
+    {
+      "id": 2,
+      "title": "Spring Pottery Fair",
+      "venue": "Akvárium Klub",
+      "city": "Budapest",
+      "date": "2026-04-18",
+      "endDate": "2026-04-20",
+      "description": "A three-day celebration of contemporary ceramics at one of Budapest's most vibrant cultural venues. Alongside fellow artists, we'll be showcasing new spring collections — lighter glazes, fresh forms, and the energy of the new season. Workshops, tastings, and a relaxed market atmosphere make this a perfect weekend outing.",
+      "highlights": ["New spring collection debut", "Wheel-throwing workshop", "Ceramic artist talks", "Natural wine & nibbles pairing"],
+      "imagePath": "/assets/events/for-events-2.jpg",
+      "openingHours": "10:00–19:00 daily",
+      "boothNumber": "A-07"
+    }
+  ]
+}
